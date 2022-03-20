@@ -48,7 +48,7 @@ Every command has to be added to the virtual console before it actually can be e
 
 	myCnsol.add(exitCommand);
 
-This command is now ready to be executed by the virtual console but it obviously makes no use of any parameters supplied. In fact it just ignores any parameter that might be passed when executing this command. If you don't care about parameters just skip to the [next section](#prompt_the_command_line_for_input). 
+This command is now ready to be executed by the virtual console but it obviously makes no use of any parameters supplied. In fact it just ignores any parameter that might be passed when executing this command. If you don't care about parameters just skip to the [next step](#prompt_the_command_line_for_input). 
 
 We will now declare a second command. This command will be called "add" and will add the first two integer parameters together and print the result to the console. The constructor call looks pretty similar to the above one except the execution because for this command we have to use parameters which can be quite complex. The constructor call for this command will look as follows:
 
