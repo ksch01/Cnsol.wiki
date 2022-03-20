@@ -8,4 +8,5 @@ This documentation contains a quick [getting started guide](https://github.com/k
 * [Getting Started](https://github.com/ksch01/Cnsol/wiki/Getting%20Started)
 * [Cnsol (Virtual Console)](https://github.com/ksch01/Cnsol/wiki/Cnsol)
 * [Commands](https://github.com/ksch01/Cnsol/wiki/Commands)
+* [Parameters](https://github.com/ksch01/Cnsol/wiki/Parameters)
 * [Execution Environment](https://github.com/ksch01/Cnsol/wiki/Execution%20Environment)
